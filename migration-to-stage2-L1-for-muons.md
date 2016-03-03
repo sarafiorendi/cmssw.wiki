@@ -31,6 +31,7 @@ In HLTrigger/Muon/
 In RecoMuon/L2MuonSeedGenerator/  
 * L2MuonSeedGenerator → L2MuonSeedGeneratorFromL1T    
   → add fillDescription method    
+    _when the cfg can be changed, we should remove the input parameter which takes the GMT collection_    
   → still need to define barrel/forward  
   → and cone radius for matching  
   _need to update also     
